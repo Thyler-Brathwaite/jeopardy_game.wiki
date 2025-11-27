@@ -21,3 +21,5 @@ The application demonstrates key software engineering practices and design princ
 The Observer pattern is used to notify the reporting component of leaderboard updates, enabling optional generation of game reports in DOCX, PDF, or TXT formats.
 ***
 
+# Class Diagram
+[3607 uml diagram.pdf](https://github.com/user-attachments/files/23794098/3607.uml.diagram.pdf)
