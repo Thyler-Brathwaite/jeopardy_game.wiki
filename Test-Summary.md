@@ -24,7 +24,7 @@ The EventLogTest class confirms the correctness of the logging functionality imp
 <img width="973" height="474" alt="image" src="https://github.com/user-attachments/assets/170385b2-50c3-40ad-8ba1-b1d6d7400563" />
 
 ***
-lll
+The JsonQuestionLoaderTest class validates the correctness of the JSON parsing which is critical for the game dynamic data loading mechanism. Since all the categories, questions, options, and answers originate from the external JSON file, it is important that the loader reads, interprets, and structures this data as intended. The first test, testFirstCategoryLoadedCorrectly(), focuses on verifying that the loader successfully reads the file and constructs the first category in the correct order. It asserts that the returned category is not null, its name matches the expected value “Variables & Data Types”, and  the appropriate number of questions which is five for this category are loaded. It then inspects the first question to confirm that its question text, point value, correct answer key, and option mapping all match the exact values in the JSON file.
 # QuestionTest
 <img width="942" height="712" alt="image" src="https://github.com/user-attachments/assets/bab796b2-d754-4a1f-a2ec-154daab07fb1" />
 
