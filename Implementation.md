@@ -20,4 +20,30 @@ Players take turns interacting with the board through simple text-based input. T
 
 
 ***
+# File Format
+he game loads all categories, questions, and multiple-choice options from the provided JSON file named sample_game_JSON.json. This file is stored in the project’s resources/ directory and follows a structured format where each category contains an array of questions, each with a price, text, correct answer, and option set.
+
+When the game starts, the user is prompted to select the file format to load. Typing json and pressing Enter instructs the system to automatically load the default JSON file from the resources/sample_game_JSON.json path and populate the game board accordingly. This ensures a consistent and repeatable initialization process each time the game is started.
+
+This file is placed in the project root/resources folder.
+[JSON File](https://github.com/user-attachments/files/23796432/sample_game_JSON.json)
+# AI-Usage
+
+Use of AI was mainly used for File Reading and Generating the report
+## AI Prompts
+
+* How to read a JSON File in Java
+* How to read a CSV File in Java
+* How to read a XML File in Java
+* Give an in depth explanation on the Observer Pattern
+* Explain Command Pattern and Invoking
+* Explain Liskov in SOLID Principle in detail
+
+## AI Generated Code
+
+<img width="307" height="61" alt="image" src="https://github.com/user-attachments/assets/545085e7-4e47-48ef-aa6c-fb1f2f75c3cd" /> <img width="702" height="514" alt="image" src="https://github.com/user-attachments/assets/9307e3f9-5af7-45db-9c60-406919d7ed52" />
+
+<img width="527" height="396" alt="image" src="https://github.com/user-attachments/assets/fd0dcf63-bcf1-49f1-81e9-197b71f1937b" />
+
+<img width="672" height="276" alt="image" src="https://github.com/user-attachments/assets/a7dc634b-85df-40d9-97db-5edd17239e85" />
 
