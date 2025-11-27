@@ -22,4 +22,5 @@ The Observer pattern is used to notify the reporting component of leaderboard up
 ***
 
 # Class Diagram
-[3607 uml diagram.pdf](https://github.com/user-attachments/files/23794098/3607.uml.diagram.pdf)
+Download Link [Direct Download](https://github.com/user-attachments/files/23794098/3607.uml.diagram.pdf)
+LucidChart Link [View on Website](https://lucid.app/lucidchart/6a3061c0-a021-47d1-81df-301d52678e52/edit?viewport_loc=-1717%2C-2180%2C4374%2C2162%2C0_0&invitationId=inv_7823cce6-6f76-4e52-813c-bf693b19aabd)
